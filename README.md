@@ -19,7 +19,7 @@ Proyek ini adalah tugas praktikum untuk kustomisasi sistem autentikasi bawaan La
     - Membuat kustom _middleware_ `IsAdmin` untuk mengamankan rute admin.
     - Menyediakan Dashboard khusus Admin pada rute `/admin/dashboard`.
 
-## Anggota Kelompok / Pengembang
+## Pengembang
 
 - **Nama:** Ahmad Raka Alkindi
 
