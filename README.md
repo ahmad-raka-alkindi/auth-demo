@@ -39,3 +39,36 @@ Sebelum menjalankan proyek ini secara lokal, pastikan Anda sudah memasang:
     git clone [https://github.com/USERNAME_LU/auth-demo.git](https://github.com/USERNAME_LU/auth-demo.git)
     cd auth-demo
     ```
+2. Install Dependensi PHP & JavaScript
+   composer install
+   npm install && npm run dev
+
+3. Konfigurasi Environment
+    - Salin file .env.example menjadi .env
+      cp .env.example .env
+    - Sesuaikan konfigurasi database Anda di file .env:
+      DB_CONNECTION=mysql
+      DB_HOST=127.0.0.1
+      DB_PORT=3306
+      DB_DATABASE=laravel
+      DB_USERNAME=root
+      DB_PASSWORD=
+
+4. Generate Application Key
+   php artisan key:generate
+
+5. Jalankan Migrasi Database
+   php artisan migrate
+
+6. Jalankan Server Lokal
+   php artisan serve
+   Akses proyek melalui browser di: http://127.0.0.1:8000
+
+## Akun Pengujian Admin
+
+Untuk menguji fitur Admin:
+
+1. Daftarkan akun baru di halaman /register.
+2. Buka phpMyAdmin, cari tabel users di database Anda.
+3. Ubah kolom role pada akun tersebut dari user menjadi admin.
+4. Akses rute khusus admin di: http://127.0.0.1:8000/admin/dashboard
